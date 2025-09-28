@@ -1,0 +1,924 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+.anasayfa{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.641),rgba(0, 0, 0, 0.183)),url("img/bcg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px;
+    background-attachment: fixed;
+
+}
+
+nav{
+    width: 80%;
+    background-color: #E5E4CA;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 5%;
+    border-radius: 45px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 99;
+    border: 2px solid #3E4B3A;
+}
+
+nav img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+
+}
+
+nav ul{
+    display: flex;
+    gap: 50px;
+
+}
+
+nav ul li a{
+    color: #3E4B3A;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* ! WP UNIVERSE */
+.wp{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
+
+
+.Btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition-duration: 0.3s;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.199);
+  background-color: #00d757;
+}
+
+.sign {
+  width: 100%;
+  transition-duration: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sign svg {
+  width: 25px;
+}
+
+.sign svg path {
+  fill: white;
+}
+.text {
+  position: absolute;
+  right: 0%;
+  width: 0%;
+  opacity: 0;
+  color: white;
+  font-size: 1.2em;
+  font-weight: 600;
+  transition-duration: 0.3s;
+}
+
+.Btn:hover {
+  width: 150px;
+  border-radius: 40px;
+  transition-duration: 0.3s;
+}
+
+.Btn:hover .sign {
+  width: 30%;
+  transition-duration: 0.3s;
+  padding-left: 10px;
+}
+
+.Btn:hover .text {
+  opacity: 1;
+  width: 70%;
+  transition-duration: 0.3s;
+  padding-right: 10px;
+}
+.Btn:active {
+  transform: translate(2px, 2px);
+}
+
+/* ! Anasayfa Content */
+.anasayfa-content{
+    width: 60%;
+    color: #E5E4CA;
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+
+.anasayfa-content h3{
+    font-size: 3.438rem;
+
+}
+
+.anasayfa-content h4{
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.anasayfa-content a{
+    padding: 5px 20px;
+    background-color: transparent;
+    border: 1px solid #E5E4CA;
+    color: #E5E4CA;
+    border-radius: 5px;
+
+}
+
+/* ! Öne Çıkanlar */
+.one-cikanlar{
+    padding: 5% 10%;
+    background-color: #E5E4CA;
+    text-align: center;
+    
+}
+
+.one-cikanlar h3{
+    font-size: 45px;
+    margin-bottom: 10px;
+    color: #3E4B3A;
+    text-align: center;
+}
+
+.urunler-kapsayici{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.urunler-kapsayici .urun{
+    width: 22%;
+    height: 800px;
+    border: 1px solid #3E4B3A;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.urunler-kapsayici .urun img{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+}
+
+.urunler-kapsayici .urun .overlay{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    border-radius: 30px;
+    position: absolute;
+    top: -100%;
+    transition: 0.4s all;
+    opacity: 0.6;
+    color: #E5E4CA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.urunler-kapsayici .urun .overlay{
+    font-size: 24px;
+    font-weight: bold;
+    color: #E5E4CA;
+}
+
+.urunler-kapsayici .urun:hover .overlay{
+    top: 0;
+}
+
+.one-cikan-btn{
+    padding: 10px 5%;
+    border: 1px solid #3E4B3A;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 30px;
+    color: #3E4B3A;
+    font-size: 20px;
+
+}
+
+/* ! Blog Kısmı */
+
+.blog-kapsayici{
+    padding: 5% 10%;
+    background-color: #3E4B3A;
+    text-align: center;
+    
+}
+
+.blog-kapsayici h3{
+    font-size: 45px;
+    color: #E5E4CA;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.blog-kapsayici .bloglar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.blog-kapsayici .bloglar .blog:hover img{
+    margin-top: -15px;
+
+}
+
+.blog-kapsayici .bloglar .blog{
+    width: 23%;
+    height: 600px;
+    border-radius: 30px;
+    position: relative;
+}
+
+.blog-kapsayici .bloglar .blog img{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    transition: 0.3s all;
+
+}
+
+.blog-kapsayici .bloglar .blog .blog-bilgi{
+    width: 100%;
+    height: 35%;
+    background-color: #E5E4CA;
+    opacity: 0.7;
+    position: absolute;
+    bottom: 0;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+
+}
+
+.blog-kapsayici .bloglar .blog .blog-bilgi p,
+.blog-kapsayici .bloglar .blog .blog-bilgi a{
+    color: #3E4B3A;
+}
+
+.blog-btn{
+    padding: 10px 5%;
+    border: 1px solid #E5E4CA;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 30px;
+    color: #E5E4CA;
+    font-size: 20px;
+}
+
+/* ! Footer Alanı */
+footer{
+    padding: 5% 10%;
+    background-color: #E5E4CA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer .sol{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #3E4B3A;
+    width: 33%;
+}
+
+footer .sol a{
+    color: #3E4B3A;
+}
+
+footer .orta{
+    width: 33%;
+    text-align: center;
+}
+
+footer .orta img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+footer .orta h3{
+    font-size: 26px;
+}
+
+footer .orta input{
+    width: 100%;
+    height: 40px;
+    border-radius: 20px;
+    padding-inline: 10px;
+    outline: 0;
+    color: #3E4B3A;
+}
+
+footer .orta input::placeholder{
+    color: #3E4B3A;
+}
+
+footer .orta input:focus{
+    outline: 1px solid #3E4B3A;
+}
+
+footer .sag{
+    width: 33%;
+    color: #3E4B3A;
+    text-align: center;
+}
+
+footer .orta .sosyal-medya{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+footer .orta .sosyal-medya .ins,
+footer .orta .sosyal-medya .fc,
+footer .orta .sosyal-medya .yt{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #3E4B3A;
+    color: #E5E4CA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+footer .orta .sosyal-medya .ins:hover{
+    background-color: purple;
+}
+
+footer .orta .sosyal-medya .fc:hover{
+    background-color: blue;
+}
+
+footer .orta .sosyal-medya i:hover{
+    transform: rotate(360deg) scale(1.2); 
+}
+
+footer .orta .sosyal-medya i{
+    transition: 0.3s all;
+}
+
+footer .orta .sosyal-medya .yt:hover{
+    background-color: red;
+}
+
+
+
+footer .orta .sosyal-medya i{
+    font-size: 25px;
+
+}
+
+.son{
+    padding: 10px;
+    background-color: #3E4B3A;
+    text-align: center;
+    color: #E5E4CA;
+    font-weight: bold;
+}
+
+/* ! Hakkımızda Sayfası */
+
+.hakkimizda{
+    padding: 10px;
+    background-color: #E5E4CA;
+}
+
+
+.hakkimizda-icerik{
+    background-color: #E5E4CA;
+    padding: 10% 10%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.hakkimizda-icerik .sol{
+    width: 48%;
+    text-align: justify;
+}
+
+.hakkimizda-icerik .sol .kalin-yazi{
+    font-weight: bold;
+}
+
+.hakkimizda-icerik .sag{
+    width: 48%;
+}
+
+.hakkimizda-icerik .sag video{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.cizgi{
+    color: #3E4B3A;
+    height: 2px;
+    background-color: #3E4B3A;
+}
+
+.ekip-kapsayici{
+    padding: 5% 10%;
+    background-color: #E5E4CA;
+    
+}
+
+.ekip-kapsayici h3{
+    font-family: "Dancing Script", cursive;
+    color: #3E4B3A;
+    font-size: 35px;
+    text-align: center;
+    margin: 30px 0px;
+}
+
+.ekip-kapsayici .ekip-uyeleri{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ekip-kapsayici .ekip-uyeleri .uye{
+    width: 33%;
+    height: 700px;
+    border: 2px solid #3E4B3A;
+    border-radius: 30px;
+}
+
+.ekip-kapsayici .ekip-uyeleri .uye img{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+}
+
+.ekip-kapsayici .ekip-uyeleri .uye .uye-bilgi{
+    text-align: center;
+    color: #3E4B3A;
+}
+
+.ekip-kapsayici .ekip-uyeleri .uye .uye-bilgi .garson{
+    font-family: "Dancing Script", cursive;
+    font-size: 24px;
+
+}
+
+/* ! Blog Sayfası Tasarımı */
+
+.blog-sayfasi{
+    padding: 10px;
+    background-color: #3E4B3A;
+}
+
+
+.blog-kapsayici h3{
+    text-align: center;
+    font-size: 35px;
+    margin-top: 30px;
+}
+
+
+/* ! İletişim Sayfası */
+
+.iletisim{
+    padding: 10px;
+    background-color: #E5E4CA;
+}
+
+.iletisim-content{
+    padding: 5% 10%;
+    background-color: #E5E4CA;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.iletisim-content .sol{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.iletisim-content .sol h3{
+    color: #3E4B3A;
+    font-size: 35px;
+}
+
+.iletisim-content .sol input,
+.iletisim-content .sol textarea{
+    margin-bottom: 5px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: 0;
+    color: #3E4B3A;
+}
+
+.iletisim-content .sol input::placeholder,
+.iletisim-content .sol textarea::placeholder{
+    color: #00d757;
+}
+
+.iletisim-content .sol input:focus,
+.iletisim-content .sol textarea:focus{
+    outline: 2px solid #3E4B3A;
+}
+
+.iletisim-content .sol a{
+    width: 50% ;
+    background-color: #3E4B3A;
+    color: #E5E4CA;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 30px;
+    margin-top: 10px;
+    
+}
+
+.iletisim-content .sag{
+    width: 30%;
+    height: 550px;
+}
+
+.iletisim-content .sag iframe{
+    width: 100%;
+    height: 100%;
+}
+
+.iconlar{
+    padding: 10% 10%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    color: #3E4B3A;
+}
+
+.iconlar .icon{
+    text-align: center;
+}
+
+.iconlar .icon i{
+    font-size: 45px;
+}
+
+.iconlar .icon h3{
+    font-size: 24px;
+}
+
+/* ! Menü Sayfası Tasarımı */
+.menu{
+    padding: 18px;
+    background-color: #3E4B3A;
+}
+
+.slider{
+    padding-top: 150px;
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-content{
+    display: flex;
+    animation: scroll 12s linear infinite;
+}
+
+.slider-content .slider-item img{
+    width: 500px;
+    height: 300px;
+    border: 1px solid #E5E4CA;
+}
+
+@keyframes scroll{
+    0%{
+        transform: translateX(0);
+    }
+
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+.menu-section{
+
+    width: 60%;
+    /* height: 1000px; */
+    border: 5px groove #E5E4CA;
+    margin: auto;
+    text-align: center;
+    padding: 2%;
+    color: #E5E4CA;
+    background-image: url(img/menu-arkaplan.jpeg);
+    background-size: 95% 100%;
+    background-repeat: no-repeat;
+  
+
+}
+
+.menu-section h3{
+    font-size: 35px;
+}
+
+.menu-section .urun{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    padding-inline: 1%;
+}
+
+.menu-section .urun h4{
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.menu-section .urun i{
+    font-size: 24px;
+}
+
+.urun .icecek,
+.urun .tatlilar{
+    width: 50%;
+    padding-inline: 5%;
+}
+.urun .icecek h4,
+.urun .tatlilar h4{
+    text-align: left;
+    text-decoration: underline;
+}
+
+.urun .menu-ul li{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ayrac{
+    width: 3px;
+    height: 700px;
+    background-color: #E5E4CA;
+}
+
+.yazii{
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.menu-btn{
+    padding: 5px 20px;
+    background-color: #E5E4CA;
+    color: #3E4B3A;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* ! RESPONSİVE TASARIM */
+
+@media screen and (max-width:850px){
+    nav ul{
+        gap: 20px;
+    }
+
+    .urunler-kapsayici .urun{
+        height: 300px;
+    }
+
+    .blog-kapsayici .bloglar .blog{
+        width: 22%;
+        height: 300px;
+    }
+
+    .hakkimizda-icerik{
+        padding: 15% 10%;
+    }
+
+    .iletisim-content{
+        padding-top: 20%;
+    }
+}
+    
+@media screen and (max-width:650px){
+
+    nav{
+        flex-direction: column;
+        position: absolute;
+    }
+
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .anasayfa-content{
+        width: 90%;
+        left: 7%;
+        top: 60%;
+    }
+
+   .hakkimizda-icerik{
+        padding-top: 50%;
+        padding-bottom: 10%;
+
+    }
+
+        .hakkimizda-icerik .sol,
+    .hakkimizda-icerik .sag{
+        width: 100%;
+    }
+
+    .hakkimizda-icerik .sag{
+        order: -1;
+    }
+
+        .iletisim-content{
+        padding-top: 50%;
+    }
+
+    .iletisim-content .sol,
+    .iletisim-content .sag{
+        width: 100%;
+    }
+
+    .slider{
+        padding-top: 300px;
+        padding-bottom: 300px;
+    }
+
+    .menu-section{
+        margin-top: 50px;
+        width: 90%;
+    }
+
+
+}
+    
+@media screen and (max-width:715px){
+    
+    footer{
+        flex-direction: column;
+    }
+
+    footer .sol, footer .orta, footer .sag{
+        width: 100%;
+    }
+
+    footer .orta{
+        order: -1;
+    }
+
+
+}
+
+
+@media screen and (max-width:600px){
+    .urunler-kapsayici .urun{
+        width: 46%;
+    }
+
+    .blog-kapsayici .bloglar .blog{
+        width: 46%;
+        height: 300px;
+    }
+
+    .blog-kapsayici .bloglar .blog .blog-bilgi p,
+    .blog-kapsayici .bloglar .blog .blog-bilgi a{
+    font-size: 12px;
+    }
+
+    .ekip-kapsayici{
+        padding-bottom: 20%;
+    }
+
+    .ekip-kapsayici .ekip-uyeleri .uye{
+        height: 300px;
+    }
+
+
+
+    
+}
+
+@media screen and (max-width:550px){
+
+    .menu-section .urun{
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    .ayrac{
+        display: none;
+    }
+
+    .urun .icecek, .urun .tatlilar{
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+
+}
+
+@media screen and (max-width:400px){
+    .urunler-kapsayici .urun{
+        width: 100%;
+        height: 400px;
+    }
+
+    .blog-kapsayici .bloglar .blog{
+        width: 100%;
+        height: 400px;
+    }
+
+    .anasayfa-content h3{
+        font-size: 3rem;
+    }
+
+    nav ul{
+        gap: 5px;
+    }
+
+    .blog-kapsayici .bloglar .blog .blog-bilgi p,
+    .blog-kapsayici .bloglar .blog .blog-bilgi a{
+    font-size: 16px;
+    }
+
+    .ekip-kapsayici{
+        padding-bottom: 30%;
+    }
+
+    .ekip-kapsayici .ekip-uyeleri .uye{
+        height: 220px;
+    }
+
+    .hakkimizda-icerik{
+        padding-top: 60%;
+    }
+
+    .blog-kapsayici{
+        padding-top: 60%;
+    }
+
+    .iletisim-content{
+        padding-top: 70%;
+    }
+}
